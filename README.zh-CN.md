@@ -1,6 +1,6 @@
 # Agent Skills Fieldguide · GitHub 实用技能精选
 
-[English](README.md) · **简体中文** · [固定版本索引](sources.lock.json)
+[English](README.md) · **简体中文** · [实战剧本](docs/playbooks.zh-CN.md) · [安装与评估](docs/install-and-evaluate.md) · [固定版本索引](sources.lock.json)
 
 ![16 Agent Skills 精选，7 个随仓库收录](assets/fieldguide.svg)
 

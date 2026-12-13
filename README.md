@@ -1,6 +1,6 @@
 # Agent Skills Field Guide
 
-**English** · [简体中文](README.zh-CN.md) · [Pinned sources](sources.lock.json)
+**English** · [简体中文](README.zh-CN.md) · [Playbooks](docs/playbooks.md) · [Install & evaluate](docs/install-and-evaluate.md) · [Pinned sources](sources.lock.json)
 
 ![Agent Skills Field Guide: 16 curated skills and 7 bundled snapshots](assets/fieldguide.svg)
 
