@@ -1,0 +1,25 @@
+name: Catalog suggestion
+description: Suggest an entry or correct an existing one. English and 简体中文 welcome.
+title: "[Catalog]: "
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Pinned source or correction
+      description: Link to the original repository, the skill path and a commit when possible.
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: First task to try
+      description: What task does this skill improve, and what result should readers check?
+    validations:
+      required: true
+  - type: textarea
+    id: caveat
+    attributes:
+      label: License and prerequisites
+      description: Link the license and note scripts, permissions, companion skills, or cloud dependencies.
+    validations:
+      required: true
