@@ -1,0 +1,287 @@
+{
+  "schema": 1,
+  "skills": [
+    {
+      "name": "verification-before-completion",
+      "repo": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/verification-before-completion",
+      "license": "MIT",
+      "license_basis": "LICENSE",
+      "entry_blob_sha1": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc",
+      "files": [
+        {
+          "sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
+          "path": "skills/verification-before-completion/SKILL.md",
+          "git_blob_sha1": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc"
+        },
+        {
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+          "path": "skills/verification-before-completion/LICENSE",
+          "git_blob_sha1": "abf0390320aa14406af7a520b9b0739fdda9bf08"
+        }
+      ]
+    },
+    {
+      "name": "receiving-code-review",
+      "repo": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/receiving-code-review",
+      "license": "MIT",
+      "license_basis": "LICENSE",
+      "entry_blob_sha1": "950da7b74bf6dbed6b8726d12ddadd65a9f5fda7",
+      "files": [
+        {
+          "sha256": "091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438",
+          "path": "skills/receiving-code-review/SKILL.md",
+          "git_blob_sha1": "950da7b74bf6dbed6b8726d12ddadd65a9f5fda7"
+        },
+        {
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+          "path": "skills/receiving-code-review/LICENSE",
+          "git_blob_sha1": "abf0390320aa14406af7a520b9b0739fdda9bf08"
+        }
+      ]
+    },
+    {
+      "name": "test-driven-development",
+      "repo": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/test-driven-development",
+      "license": "MIT",
+      "license_basis": "LICENSE",
+      "entry_blob_sha1": "46838cc9e893c06259e3bdad0fc2425b36242f15",
+      "files": [
+        {
+          "sha256": "64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d",
+          "path": "skills/test-driven-development/SKILL.md",
+          "git_blob_sha1": "46838cc9e893c06259e3bdad0fc2425b36242f15"
+        },
+        {
+          "sha256": "51471c853306ff92ca8bb41dcaea05f31c0e46b03651f8f3c99754b7172f4ae1",
+          "path": "skills/test-driven-development/writing-good-tests.md",
+          "git_blob_sha1": "d3c4482fd30b4f9084bb61545fe73939a7502c28"
+        },
+        {
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+          "path": "skills/test-driven-development/LICENSE",
+          "git_blob_sha1": "abf0390320aa14406af7a520b9b0739fdda9bf08"
+        }
+      ]
+    },
+    {
+      "name": "systematic-debugging",
+      "repo": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/systematic-debugging",
+      "license": "MIT",
+      "license_basis": "LICENSE",
+      "entry_blob_sha1": "49ac00f03e8d6cd4e5bcc231baab562530e0841d",
+      "files": []
+    },
+    {
+      "name": "codebase-design",
+      "repo": "mattpocock/skills",
+      "commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
+      "path": "skills/engineering/codebase-design",
+      "license": "MIT",
+      "license_basis": "LICENSE",
+      "entry_blob_sha1": "3f63c8146dd2604b419c929e9876b90c30d410e9",
+      "files": []
+    },
+    {
+      "name": "diagnosing-bugs",
+      "repo": "mattpocock/skills",
+      "commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
+      "path": "skills/engineering/diagnosing-bugs",
+      "license": "MIT",
+      "license_basis": "LICENSE",
+      "entry_blob_sha1": "d039541ddd1c46e6ddbd662fe99d49b686fc5e12",
+      "files": []
+    },
+    {
+      "name": "domain-modeling",
+      "repo": "mattpocock/skills",
+      "commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
+      "path": "skills/engineering/domain-modeling",
+      "license": "MIT",
+      "license_basis": "LICENSE",
+      "entry_blob_sha1": "310b16e0b7147a1f566921273829574c11e02b39",
+      "files": [
+        {
+          "sha256": "d0ad21ef16c6d77ef309b24916c4a0fa38f54fed61b9ec07d31e6f26ac967092",
+          "path": "skills/domain-modeling/SKILL.md",
+          "git_blob_sha1": "310b16e0b7147a1f566921273829574c11e02b39"
+        },
+        {
+          "sha256": "76f8be226ec34c6dbc298f6cdecade75f012b30001ff13cf0ca3a620761656b4",
+          "path": "skills/domain-modeling/ADR-FORMAT.md",
+          "git_blob_sha1": "274ca5e7f62aea2d3f08be4b10f2e7ebbd2295d6"
+        },
+        {
+          "sha256": "479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6",
+          "path": "skills/domain-modeling/GLOSSARY-FORMAT.md",
+          "git_blob_sha1": "09f5f79d9f625304e51ee93a1940167a582360c1"
+        },
+        {
+          "sha256": "f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b",
+          "path": "skills/domain-modeling/agents/openai.yaml",
+          "git_blob_sha1": "7f1522d2f11506ee205275ab7c282aa52366ecf6"
+        },
+        {
+          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+          "path": "skills/domain-modeling/LICENSE",
+          "git_blob_sha1": "f1dd2c09108dde1a5f56097cee8461b3ea834499"
+        }
+      ]
+    },
+    {
+      "name": "frontend-design",
+      "repo": "anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/frontend-design",
+      "license": "Apache-2.0",
+      "license_basis": "skills/frontend-design/LICENSE.txt",
+      "entry_blob_sha1": "a5333457c414d20d625f307df945842c0952ecc3",
+      "files": [
+        {
+          "sha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3",
+          "path": "skills/frontend-design/SKILL.md",
+          "git_blob_sha1": "a5333457c414d20d625f307df945842c0952ecc3"
+        },
+        {
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+          "path": "skills/frontend-design/LICENSE.txt",
+          "git_blob_sha1": "f433b1a53f5b830a205fd2df78e2b34974656c7b"
+        }
+      ]
+    },
+    {
+      "name": "docx",
+      "repo": "anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/docx",
+      "license": "Apache-2.0",
+      "license_basis": "skills/docx/LICENSE.txt",
+      "entry_blob_sha1": "a95379e1bb058bbca8c51edbd30de4d31ae4785b",
+      "files": []
+    },
+    {
+      "name": "skill-creator",
+      "repo": "anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/skill-creator",
+      "license": "Apache-2.0",
+      "license_basis": "skills/skill-creator/LICENSE.txt",
+      "entry_blob_sha1": "65b3a402dbd09b8e83f9d637c6b553875189085c",
+      "files": []
+    },
+    {
+      "name": "gh-fix-ci",
+      "repo": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/gh-fix-ci",
+      "license": "Apache-2.0",
+      "license_basis": "skills/.curated/gh-fix-ci/LICENSE.txt",
+      "entry_blob_sha1": "76bdeb6a7bff93cbe924c0652f1fd7a3c3ffc46c",
+      "files": []
+    },
+    {
+      "name": "gh-address-comments",
+      "repo": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/gh-address-comments",
+      "license": "Apache-2.0",
+      "license_basis": "skills/.curated/gh-address-comments/LICENSE.txt",
+      "entry_blob_sha1": "0ee19e080dc9f0b082157080d1e65511ddc49e7e",
+      "files": []
+    },
+    {
+      "name": "react-best-practices",
+      "repo": "vercel-labs/agent-skills",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/react-best-practices",
+      "license": "MIT",
+      "license_basis": "skills/react-best-practices/SKILL.md",
+      "entry_blob_sha1": "f5a51b96071cb285913badc2376c2aa56d9124a7",
+      "files": []
+    },
+    {
+      "name": "pdf",
+      "repo": "anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/pdf",
+      "license": "Apache-2.0",
+      "license_basis": "skills/pdf/LICENSE.txt",
+      "entry_blob_sha1": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2",
+      "files": []
+    },
+    {
+      "name": "handoff",
+      "repo": "mattpocock/skills",
+      "commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
+      "path": "skills/productivity/handoff",
+      "license": "MIT",
+      "license_basis": "LICENSE",
+      "entry_blob_sha1": "d71825f2bcfb10e2f60ef00866952c9d28213584",
+      "files": [
+        {
+          "sha256": "b6976f8159ee2d55c4810f955bbf6e16183c80ffcaff6f9627c0d7b6fa96fb05",
+          "path": "skills/handoff/SKILL.md",
+          "git_blob_sha1": "d71825f2bcfb10e2f60ef00866952c9d28213584"
+        },
+        {
+          "sha256": "5c479fd562c691851690e8b18c8501045bef0943c10743d636b2fae26add1d28",
+          "path": "skills/handoff/agents/openai.yaml",
+          "git_blob_sha1": "6e1d8da121beceddc2f9ec7fa8714c1d914dd11a"
+        },
+        {
+          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+          "path": "skills/handoff/LICENSE",
+          "git_blob_sha1": "f1dd2c09108dde1a5f56097cee8461b3ea834499"
+        }
+      ]
+    },
+    {
+      "name": "internal-comms",
+      "repo": "anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/internal-comms",
+      "license": "Apache-2.0",
+      "license_basis": "skills/internal-comms/LICENSE.txt",
+      "entry_blob_sha1": "56ea935b74f371bfeb4c7d3c19d5139df866e73b",
+      "files": [
+        {
+          "sha256": "067b7587a344a928fc6534ef66b1bcd591fc7c26d207ea7ca3334aeb678d6475",
+          "path": "skills/internal-comms/SKILL.md",
+          "git_blob_sha1": "56ea935b74f371bfeb4c7d3c19d5139df866e73b"
+        },
+        {
+          "sha256": "087e4363c0f3513728a7e695eeb9ead5c3ecd12a4681b59340691180e65b68fc",
+          "path": "skills/internal-comms/examples/3p-updates.md",
+          "git_blob_sha1": "5329bfbf3b47035946a3995dd63025799b582f8c"
+        },
+        {
+          "sha256": "30f81cfbdb03858a006169c72169024089c7c5d3d32611d337782da4f38c86b5",
+          "path": "skills/internal-comms/examples/company-newsletter.md",
+          "git_blob_sha1": "4997a072b62ed7f65a9fd113903db3d9eba34b98"
+        },
+        {
+          "sha256": "5ecd3356cd6666937f2ebefa753253edfdbdca15e368d07baf398bfcced72484",
+          "path": "skills/internal-comms/examples/faq-answers.md",
+          "git_blob_sha1": "395262a860636434593cd3c3da258000231ea4f6"
+        },
+        {
+          "sha256": "4d3a4bb198a77626bcf018e96b2b45a2dbabed172d4ade0fcd70d23ae8a47a47",
+          "path": "skills/internal-comms/examples/general-comms.md",
+          "git_blob_sha1": "0ea977018ca8167d39bfc9adb253f80336819578"
+        },
+        {
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
+          "path": "skills/internal-comms/LICENSE.txt",
+          "git_blob_sha1": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+        }
+      ]
+    }
+  ]
+}
